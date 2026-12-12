@@ -85,7 +85,7 @@ h3 {
   left: 1rem;
   top: 1rem;
 }
-/* header: Flexbox */
+/* HEADER: Flexbox places the brand and navigation on one line. */
 .site-header {
   background: var(--cream);
   border-bottom: 1px solid var(--beige);
@@ -157,7 +157,7 @@ h3 {
     transform 0.3s,
     opacity 0.3s;
 }
-/* buttons */
+/* BUTTONS: shared appearance for links styled as buttons. */
 .btn {
   display: inline-block;
   padding: 0.85rem 1.7rem;
@@ -197,7 +197,7 @@ h3 {
   text-underline-offset: 4px;
   text-decoration-color: var(--terracotta);
 }
-/* hero */
+/* HERO: Flexbox balances the introductory text and main image. */
 .hero {
   background: var(--cream);
   padding-block: clamp(2.5rem, 6vw, 5rem);
@@ -219,7 +219,7 @@ h3 {
   object-fit: cover;
   width: 100%;
 }
-/* sections */
+/* CONTENT SECTIONS: reusable spacing and image/text layouts. */
 .section {
   padding-block: clamp(3rem, 8vw, 6rem);
 }
@@ -259,7 +259,7 @@ h3 {
   padding-block: clamp(3rem, 7vw, 5rem);
   border-bottom: 1px solid var(--beige);
 }
-/* products */
+/* PRODUCTS: CSS Grid lays out cards; Flexbox arranges content inside each card. */
 .grid {
   display: grid;
   gap: var(--gap);
@@ -357,7 +357,7 @@ h3 {
 .hidden {
   display: none !important;
 }
-/* values */
+/* VALUES AND FEATURE IMAGE: columns and a text overlay on a background image. */
 .values {
   display: flex;
   gap: var(--gap);
@@ -404,7 +404,7 @@ h3 {
 .cta {
   background: var(--beige);
 }
-/* contact */
+/* CONTACT: form controls, information columns and the decorative map panel. */
 .contact-grid {
   display: flex;
   gap: clamp(2rem, 6vw, 5rem);
@@ -458,7 +458,7 @@ h3 {
   transform: rotate(-45deg);
   margin-bottom: 0.8rem;
 }
-/* footer */
+/* FOOTER: closing information arranged in a responsive grid. */
 .site-footer {
   background: var(--espresso);
   color: var(--beige);
@@ -496,7 +496,7 @@ h3 {
   padding-block: 1.2rem;
   font-size: 0.85rem;
 }
-/* tablet */
+/* TABLET: reduce columns and reveal the collapsible navigation button. */
 @media (max-width: 960px) {
   .grid-4,
   .grid-3 {
@@ -557,7 +557,7 @@ h3 {
     transform: translateY(-7px) rotate(-45deg);
   }
 }
-/* mobile */
+/* MOBILE: stack cards and footer columns on narrow screens. */
 @media (max-width: 600px) {
   .grid-4,
   .grid-3,
@@ -572,6 +572,7 @@ h3 {
     font-size: 1rem;
   }
 }
+/* ACCESSIBILITY: respect the visitor's reduced-motion preference. */
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
