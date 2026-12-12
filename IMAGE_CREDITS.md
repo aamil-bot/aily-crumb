@@ -1,6 +1,6 @@
 # Image Credits
 
-The website uses photographs served from Unsplash image CDN URLs. Each photo page identifies the photographer and states that the image is free to use under the Unsplash License. The HTML keeps the original local placeholder file as a fallback if a remote image cannot load. For a final public release, verify the photo page and licence again and download locally optimised copies if desired.
+The website uses photographs served from Unsplash image CDN URLs. Each photo page identifies the photographer and states that the image is free to use under the Unsplash License. The HTML keeps the original local fallback image if a remote image cannot load. For a final public release, verify the photo page and licence again and download locally optimised copies if desired.
 
 | File | Subject | Photographer | Source | Licence stated on source page |
 |---|---|---|---|---|
@@ -15,4 +15,4 @@ The website uses photographs served from Unsplash image CDN URLs. Each photo pag
 | `brownie.jpg` | Dark chocolate brownie with chopped nuts | Shuvro Mojumder | [Unsplash photo](https://unsplash.com/photos/dark-chocolate-brownie-with-chopped-nuts-6w78S9hAF7o) | Unsplash License |
 | `lemon-cake.jpg` | Two slices of lemon cake on a plate | Anna Zaro | [Unsplash photo](https://unsplash.com/photos/two-slices-of-lemon-cake-on-a-plate-GOJu7qQz7Lc) | Unsplash License |
 
-**Note:** The hero and bakery-interior slots currently use the same bakery interior photograph to maintain consistent art direction. Replace one with a distinct bakery-wide photograph if you want more visual variety.
+**Notes:** `hero-bakery.jpg` and `bakery-interior.jpg` are the same photograph, used on different pages. The multigrain slot shows an assortment of artisan loaves rather than a single multigrain loaf; replace it with a seeded-loaf photo if you prefer.

@@ -24,7 +24,9 @@ Normal `<a href="menu.html">` links connect pages. `aria-current="page"` marks t
 ## 6. JavaScript (script.js)
 - Toggles class `open` on the nav when the hamburger is clicked (and updates `aria-expanded`).
 - Menu filter buttons add class `hidden` to categories that do not match.
-- The contact form calls `preventDefault()` and shows a demo message. Nothing is sent.
+- `CONFIG` (top of the file) holds email, phone, WhatsApp number, address, hours and social links. JavaScript fills them into the contact page and footer, and hides any that are empty (it also hides empty email, phone and social links).
+- Buy Now buttons: JavaScript reads the product name and price from the card and builds a `wa.me` WhatsApp link. If no WhatsApp number is set, the button becomes a disabled "Ordering soon" state instead of a broken link.
+- The contact form checks each field and shows error messages. A valid form then posts to `formEndpoint` if set, or opens a prefilled email (`mailto:`), or says it is not switched on yet. It never claims delivery unless a form service confirms it.
 
 ## 7. Images and alt text
 `<img src="..." alt="...">` loads the picture. Alt text is read by screen readers and shown if the image fails. `max-width:100%;height:auto` makes images scale; `object-fit:cover` crops neatly; `loading="lazy"` delays offscreen images.
@@ -34,4 +36,4 @@ GitHub serves your static files for free from a repository. Because paths are re
 
 
 ## Image loading and fallback
-Product and editorial images are requested from Unsplash so the site displays genuine bakery photography when connected to the internet. Each image has a `data-fallback` attribute pointing to the bundled local placeholder. The JavaScript listens for an image load error and switches to that local file, preventing broken image icons when the remote image is unavailable. Photo credits are recorded in `IMAGE_CREDITS.md`.
+Product and editorial images are requested from Unsplash so the site displays genuine bakery photography when connected to the internet. Each image has a `data-fallback` attribute pointing to the bundled local fallback. The JavaScript listens for an image load error and switches to that local file, preventing broken image icons when the remote image is unavailable. Photo credits are recorded in `IMAGE_CREDITS.md`.
