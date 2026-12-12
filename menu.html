@@ -18,7 +18,8 @@
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
+    <!-- Shared header: navigation is reused on every page for consistency. -->
+  <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="index.html"
           ><span class="brand-name">DAILY CRUMB</span
@@ -44,6 +45,7 @@
       </div>
     </header>
     <main id="main">
+      <!-- Page introduction and category filter buttons. -->
       <section class="page-head">
         <div class="container">
           <h1>Fresh From Our Oven.</h1>
@@ -69,6 +71,7 @@
       </section>
       <section class="section">
         <div class="container">
+          <!-- Each menu category uses data-group to match the JavaScript filter. -->
           <section class="menu-cat" data-group="bread">
             <h2>Bread</h2>
             <div class="grid grid-3">
@@ -307,6 +310,7 @@
         </div>
       </section>
     </main>
+    <!-- Shared footer: navigation and fictional bakery contact details. -->
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
