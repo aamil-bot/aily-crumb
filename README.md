@@ -12,6 +12,11 @@ HTML5, CSS3 (variables, Flexbox, Grid, media queries), vanilla JavaScript, Googl
 daily-crumb/  index.html  menu.html  about.html  contact.html  style.css  script.js
               images/ (10 jpg files)  README.md  CODE_EXPLANATION.md
 ```
+## Learning and viva resources
+- `BEGINNER_CODE_GUIDE.md` explains the project structure and HTML, CSS and JavaScript concepts in beginner-friendly language.
+- `VIVA_QUESTIONS.md` contains practice questions and a practical demonstration checklist.
+- `CODE_EXPLANATION.md` gives a shorter technical summary.
+
 ## Run locally
 Open the folder in VS Code, install the **Live Server** extension, right-click `index.html`, choose **Open with Live Server**.
 
