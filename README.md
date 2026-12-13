@@ -1,54 +1,48 @@
-# Daily Crumb — Rustic European Artisan Bakery Website
+# Daily Crumb: Neighbourhood Bakery Website
+A four-page static website for Daily Crumb, a neighbourhood bakery in Bhopal, Madhya Pradesh (sourdough, pastries, cakes and coffee). Built with HTML5, CSS3 and vanilla JavaScript. No frameworks or backend.
 
-A four-page static website project for the BDes Semester 5 UI/UX Web Coding assignment. The project demonstrates semantic HTML, external CSS, Flexbox and Grid layouts, responsive styling, accessible image text, navigation and JavaScript interactions.
-
-## Pages
-- `index.html` — home page
-- `menu.html` — bakery menu and product cards
-- `about.html` — bakery story
-- `contact.html` — contact information and enquiry form
-
-## Technologies
-HTML5, CSS3, vanilla JavaScript and Google Fonts. No front-end framework is required.
-
-## Project structure
+## Folder structure
 ```
-aily-crumb/
-  index.html
-  menu.html
-  about.html
-  contact.html
-  style.css
-  script.js
-  images/
-  README.md
-  CODE_EXPLANATION.md
-  IMAGE_CREDITS.md
-  BEGINNER_CODE_GUIDE.md
-  VIVA_QUESTIONS.md
+daily-crumb/  index.html  menu.html  about.html  contact.html
+              style.css   script.js (site settings + behaviour)
+              images/ (local fallback images)  README.md  CODE_EXPLANATION.md  IMAGE_CREDITS.md
 ```
 
-## Run locally
-Open the project folder in Visual Studio Code. Install the Live Server extension, right-click `index.html`, and select **Open with Live Server**.
+## Run locally (VS Code Live Server)
+1. Open the `daily-crumb` folder in VS Code.
+2. Install the **Live Server** extension.
+3. Right-click `index.html` and choose **Open with Live Server**.
 
-## Publish with GitHub Pages
-In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select `main` and `/(root)`, then save. Once deployment finishes, the site should be available at:
+## Configure business details (before launch)
+The `CONFIG` block in `script.js` is already populated with the contact details supplied for this project. Review them with the owner before launch. One edit updates every page. Optional details that are not yet verified (such as the street address and map location) remain blank and are not presented as confirmed.
 
-`https://aamil-bot.github.io/aily-crumb/`
+| Setting | What to enter | While empty |
+|---|---|---|
+| `email` | `hussain67@gmail.com` | Displayed as a mail link; mail app handoff is used by the form |
+| `phone` | `+91 87650 98348` | Displayed as a telephone link |
+| `whatsapp` | `918765098348` (country code + supplied number) | Used for product and general order enquiries |
+| `address` | Not supplied yet | Only Bhopal, Madhya Pradesh is shown |
+| `mapQuery` | Not supplied yet | No exact map pin or directions link is shown |
+| `hours` | Monday–Saturday 8:00 AM–8:00 PM; Sunday 9:00 AM–2:00 PM | Displayed on contact page and footer; confirm with owner before launch |
+| `social` | Instagram: `https://www.instagram.com/daily.crumbsss/` | Instagram link is displayed; unconfigured networks are hidden |
+| `formEndpoint` | Not configured | Form opens the visitor's email app with a prefilled message; visitor must press Send |
 
-## Learning resources
-- `BEGINNER_CODE_GUIDE.md` — beginner-friendly explanation of the project structure and HTML, CSS and JavaScript.
-- `VIVA_QUESTIONS.md` — practice questions and a demonstration checklist.
-- `CODE_EXPLANATION.md` — concise technical overview.
+## WhatsApp ordering
+Each Buy Now button opens WhatsApp with a message built from the product name and the price on the card, for example: "Hello Daily Crumb, I would like to order Classic Butter Croissant (₹120). Could you please confirm availability?" This is an enquiry flow only. There is no checkout or online payment.
+
+## Contact form
+The form validates name, email, subject and message. The current configuration uses a `mailto:` handoff: the visitor's email application opens with a prefilled message addressed to `hussain67@gmail.com`; the visitor must press Send. This is not an automatic server-side submission. For automatic submissions, configure and test a form service endpoint in `formEndpoint`.
+
+## Publish on GitHub Pages
+1. Create a GitHub repository and upload the *contents* of `daily-crumb/` (so `index.html` is at the root).
+2. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+3. After a minute the site is live at `https://<username>.github.io/<repo>/`.
 
 ## Images
-See `IMAGE_CREDITS.md` for image sources and credits. The project includes local image files; some page image references may also use remote Unsplash image URLs. Internet access may be required for remote images and Google Fonts.
+Photos load from the Unsplash CDN, with the files in `images/` as local fallbacks if a photo cannot load. Credits are in `IMAGE_CREDITS.md`. For production, consider downloading and compressing the photos into `images/` and updating the `src` values.
 
-## Contact configuration
-The website contact details are configured in the page files and JavaScript. Before making the site public, verify that the phone number, email address, Instagram profile and WhatsApp number are correct and that you have permission to publish them.
+## Features
+Responsive layout, hamburger menu, category filters, WhatsApp Buy Now buttons, validated contact form, skip link, visible focus states, reduced-motion support.
 
-## Functionality and limitations
-- The layout is responsive and includes mobile navigation and menu filtering.
-- Product order links open a WhatsApp enquiry; this requires the configured number to be registered with WhatsApp.
-- The contact form is a front-end demo that uses the visitor's email application. It does not store submissions on a server.
-- The site does not use a database or a back-end service.
+## Known limitations
+No backend, payments or order database. Photos and Google Fonts need an internet connection. The supplied phone, email, WhatsApp and Instagram details are configured. The exact street address and a verified map location are still not supplied. Confirm the published opening hours with the owner. The WhatsApp link assumes the supplied phone number is registered on WhatsApp.
