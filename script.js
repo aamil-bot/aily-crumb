@@ -24,7 +24,7 @@ const CONFIG={
   email:'hussain67@gmail.com',
   phone:'+91 87650 98348',
   whatsapp:'918765098348', // India country code + the supplied 10-digit number
-  address:'',              // Add the verified street address when available
+  address:'67, 10 No. Market, Arera Colony', // Owner-provided street address
   city:'Bhopal, Madhya Pradesh',
   mapQuery:'',              // Add a verified address before enabling a map or directions link
   hours:['Monday–Saturday: 8:00 AM–8:00 PM','Sunday: 9:00 AM–2:00 PM'],
