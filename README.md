@@ -1,55 +1,54 @@
-# Daily Crumb: Rustic European Artisan Bakery Website
-A four-page static website for a **fictional** bakery, made for BDes Semester 5, UI/UX Web Coding. It has no real business history, awards or testimonials.
+# Daily Crumb — Rustic European Artisan Bakery Website
 
-## Objectives
-Show HTML5 structure, one external stylesheet, Flexbox, responsive design, alt text and working links, with a consistent brand across Home, Menu, Story and Contact.
+A four-page static website project for the BDes Semester 5 UI/UX Web Coding assignment. The project demonstrates semantic HTML, external CSS, Flexbox and Grid layouts, responsive styling, accessible image text, navigation and JavaScript interactions.
+
+## Pages
+- `index.html` — home page
+- `menu.html` — bakery menu and product cards
+- `about.html` — bakery story
+- `contact.html` — contact information and enquiry form
 
 ## Technologies
-HTML5, CSS3 (variables, Flexbox, Grid, media queries), vanilla JavaScript, Google Fonts (Cormorant Garamond, DM Sans). No frameworks.
+HTML5, CSS3, vanilla JavaScript and Google Fonts. No front-end framework is required.
 
-## Structure
+## Project structure
 ```
-daily-crumb/  index.html  menu.html  about.html  contact.html  style.css  script.js
-              images/ (10 jpg files)  README.md  CODE_EXPLANATION.md
+aily-crumb/
+  index.html
+  menu.html
+  about.html
+  contact.html
+  style.css
+  script.js
+  images/
+  README.md
+  CODE_EXPLANATION.md
+  IMAGE_CREDITS.md
+  BEGINNER_CODE_GUIDE.md
+  VIVA_QUESTIONS.md
 ```
-## Learning and viva resources
-- `BEGINNER_CODE_GUIDE.md` explains the project structure and HTML, CSS and JavaScript concepts in beginner-friendly language.
-- `VIVA_QUESTIONS.md` contains practice questions and a practical demonstration checklist.
-- `CODE_EXPLANATION.md` gives a shorter technical summary.
 
 ## Run locally
-Open the folder in VS Code, install the **Live Server** extension, right-click `index.html`, choose **Open with Live Server**.
+Open the project folder in Visual Studio Code. Install the Live Server extension, right-click `index.html`, and select **Open with Live Server**.
 
-## Publish on GitHub Pages
-1. Create a GitHub repository and upload the *contents* of `daily-crumb/` (so `index.html` is at the root).
-2. Go to **Settings > Pages**. Under Source choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-3. After a minute your site appears at `https://<username>.github.io/<repo>/`.
+## Publish with GitHub Pages
+In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select `main` and `/(root)`, then save. Once deployment finishes, the site should be available at:
 
-## Images (important)
-See `IMAGE_CREDITS.md` for the table to fill in as you add photos.
-The pages now use genuine Unsplash photographs via the Unsplash image CDN. The original local generated placeholder files remain as fallbacks if a remote photo fails to load. Photo authors, source pages and licence notes are listed in `IMAGE_CREDITS.md`. Internet access is required to load the photographs:
+`https://aamil-bot.github.io/aily-crumb/`
 
-| File | Suggested subject | Source/credit |
-|---|---|---|
-| hero-bakery.jpg | Bakery table, loaves and pastries | _add_ |
-| sourdough.jpg | Sourdough loaf | _add_ |
-| croissant.jpg | Butter croissant | _add_ |
-| pain-au-chocolat.jpg | Pain au chocolat | _add_ |
-| cinnamon-roll.jpg | Cinnamon roll | _add_ |
-| baguette.jpg | Baguettes | _add_ |
-| multigrain.jpg | Multigrain loaf | _add_ |
-| brownie.jpg | Brownie | _add_ |
-| lemon-cake.jpg | Lemon drizzle cake | _add_ |
-| bakery-interior.jpg | Cosy bakery interior | _add_ |
+## Learning resources
+- `BEGINNER_CODE_GUIDE.md` — beginner-friendly explanation of the project structure and HTML, CSS and JavaScript.
+- `VIVA_QUESTIONS.md` — practice questions and a demonstration checklist.
+- `CODE_EXPLANATION.md` — concise technical overview.
 
-Landscape images are requested in appropriately sized responsive variants from Unsplash. For a production deployment, consider downloading and optimising the credited images into the `images/` folder to avoid relying on a third-party CDN.
+## Images
+See `IMAGE_CREDITS.md` for image sources and credits. The project includes local image files; some page image references may also use remote Unsplash image URLs. Internet access may be required for remote images and Google Fonts.
 
-## Features
-Responsive layout, hamburger menu, menu category filter, WhatsApp order enquiry links, demo contact form, skip link, focus states, reduced-motion support.
+## Contact configuration
+The website contact details are configured in the page files and JavaScript. Before making the site public, verify that the phone number, email address, Instagram profile and WhatsApp number are correct and that you have permission to publish them.
 
-## Placeholders to replace
-- WhatsApp number `910000000000` (in every `wa.me` link, `contact.html` and the product cards)
-- Phone `tel:+910000000000`, social media links, your name/enrolment in the footer if required.
-
-## Known limitations
-The contact form is front-end only; nothing is sent. The map is an illustrated placeholder. Images are placeholders until you replace them. Google Fonts need an internet connection (a serif/sans-serif fallback is used offline).
+## Functionality and limitations
+- The layout is responsive and includes mobile navigation and menu filtering.
+- Product order links open a WhatsApp enquiry; this requires the configured number to be registered with WhatsApp.
+- The contact form is a front-end demo that uses the visitor's email application. It does not store submissions on a server.
+- The site does not use a database or a back-end service.
